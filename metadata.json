@@ -1,0 +1,6 @@
+{
+  "name": "Bloxd Stats Tracker",
+  "description": "A comprehensive statistics dashboard, leaderboards, AI training coach, and customizable 2D player character visualizer for Bloxd.io players.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
